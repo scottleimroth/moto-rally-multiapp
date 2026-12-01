@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-01T03:11:28.288479",
-  "totalEvents": 14,
+  "lastUpdated": "2026-12-01T12:59:40.796083",
+  "totalEvents": 15,
   "sources": [
     "Motorcycle Rallies Australia",
     "Just Bikes",
@@ -24,94 +24,6 @@
   "errors": [],
   "events": [
     {
-      "id": "e96760e19867",
-      "title": "2026 ULVERSTONE CAR & BIKE SHOW",
-      "description": "2026 ULVERSTONE CAR & BIKE SHOW Nov 2nd TAS, 7315",
-      "startDate": "2026-11-02",
-      "location": "TAS 7315",
-      "state": "TAS",
-      "category": "show",
-      "sourceUrl": "https://www.justbikes.com.au/events/2026-ulverstone-car-bike-show/1087471",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "267be3daf44e",
-      "title": "Trawalla Historic Sprint",
-      "description": "Trawalla Historic Sprint Nov 14th VIC, 3373",
-      "startDate": "2026-11-14",
-      "location": "VIC 3373",
-      "state": "VIC",
-      "category": "other",
-      "sourceUrl": "https://www.justbikes.com.au/events/trawalla-historic-sprint/1099159",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "a41cacd4fb83",
-      "title": "2026 Forktree Yankalilla Classic Motor Show",
-      "description": "2026 Forktree Yankalilla Classic Motor Show Nov 15th SA, 5203",
-      "startDate": "2026-11-15",
-      "location": "SA 5203",
-      "state": "SA",
-      "category": "show",
-      "sourceUrl": "https://www.justbikes.com.au/events/2026-forktree-yankalilla-classic-motor-show/1091679",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "8f274f647bf4",
-      "title": "Colac & District Show and Shine",
-      "description": "Colac & District Show and Shine Nov 21st VIC, 3250",
-      "startDate": "2026-11-21",
-      "location": "VIC 3250",
-      "state": "VIC",
-      "category": "show",
-      "sourceUrl": "https://www.justbikes.com.au/events/colac-district-show-and-shine/1087551",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "e137ea66a3eb",
-      "title": "ROSS MOTORCYCLE DAY",
-      "description": "ROSS MOTORCYCLE DAY Nov 22nd TAS, 7209",
-      "startDate": "2026-11-22",
-      "location": "TAS 7209",
-      "state": "TAS",
-      "category": "other",
-      "sourceUrl": "https://www.justbikes.com.au/events/ross-motorcycle-day/1096563",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "10927edba9ef",
-      "title": "Bendigo National Swap Meet 2026",
-      "description": "Bendigo National Swap Meet 2026 Nov 14th VIC, 3550",
-      "startDate": "2026-11-26",
-      "location": "VIC 3550",
-      "state": "VIC",
-      "category": "swap_meet",
-      "sourceUrl": "https://www.justbikes.com.au/events/bendigo-national-swap-meet-2026/1096329",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "db70ba59faa4",
-      "title": "Shepparton Springnats 2026",
-      "description": "Shepparton Springnats 2026 Nov 27th VIC, 3630",
-      "startDate": "2026-11-26",
-      "location": "VIC 3630",
-      "state": "VIC",
-      "category": "other",
-      "sourceUrl": "https://www.justbikes.com.au/events/shepparton-springnats-2026/1081046",
-      "sourceName": "Just Bikes"
-    },
-    {
-      "id": "28b87f3775ea",
-      "title": "Cruise For Kids - Toowoomba",
-      "description": "Cruise For Kids - Toowoomba Nov 28th QLD, 4350",
-      "startDate": "2026-11-28",
-      "location": "QLD 4350",
-      "state": "QLD",
-      "category": "other",
-      "sourceUrl": "https://www.justbikes.com.au/events/cruise-for-kids-toowoomba/1087552",
-      "sourceName": "Just Bikes"
-    },
-    {
       "id": "3e2c8a0cdf27",
       "title": "Now in its 43rd year, All British Day at Echunga is one of South Australia’s most beloved celebratio",
       "description": "Now in its 43rd year, All British Day at Echunga is one of South Australia’s most beloved celebrations of British engineering — and what a celebration it is! Owners of British motorcycles and motor vehicles gather on the oval to display their beautifully crafted machines to an enthusiastic public, creating a spectacular showcase of heritage design and craftsmanship. Gates open for spectators at 10.30am, with displays running through to 3.00pm. Fancy a proper start to the day? Join fellow enthusi",
@@ -121,6 +33,17 @@
       "category": "rally",
       "sourceUrl": "https://www.oldbikemag.com.au/october-rally-calendar/",
       "sourceName": "Old Bike Australasia"
+    },
+    {
+      "id": "d54bf7238e87",
+      "title": "Wednesday Ride - Goulburn, NSW (Club Event)",
+      "description": "Wednesday Ride - Goulburn, NSW (Club Event) BMWMCC Monthly Mid-Week Meet, Coffee & Ride - 3 December 2026 BMWMCC 2026 Awards & Christmas Lunch (Club Event) Terribly British Day, Canberra Antique & Classic Motor Club Inc.",
+      "startDate": "2026-12-03",
+      "location": "NSW None",
+      "state": "NSW",
+      "category": "rally",
+      "sourceUrl": "https://www.bmwmcc.au/event-6910447?CalendarViewType=1&SelectedDate=12/1/2026",
+      "sourceName": "BMW MCC Canberra"
     },
     {
       "id": "cefcc1954043",
@@ -145,6 +68,17 @@
       "sourceName": "Just Bikes"
     },
     {
+      "id": "ce23f07ec9c8",
+      "title": "Wandin Custom Car & Bike Show",
+      "description": "Wandin Custom Car & Bike Show Dec 16th VIC, 3139",
+      "startDate": "2026-12-16",
+      "location": "VIC 3139",
+      "state": "VIC",
+      "category": "show",
+      "sourceUrl": "https://www.justbikes.com.au/events/wandin-custom-car-bike-show/1105930",
+      "sourceName": "Just Bikes"
+    },
+    {
       "id": "93d74ff40c04",
       "title": "The 42nd Annual Korumburra Swap Meet",
       "description": "The 42nd Annual Korumburra Swap Meet Jan 10th VIC, 3950",
@@ -156,6 +90,17 @@
       "sourceName": "Just Bikes"
     },
     {
+      "id": "a655dbd0d4b7",
+      "title": "BRIDPORT CAR & BIKE SHOW",
+      "description": "BRIDPORT CAR & BIKE SHOW Jan 10th TAS, 7262",
+      "startDate": "2027-01-10",
+      "location": "TAS 7262",
+      "state": "TAS",
+      "category": "show",
+      "sourceUrl": "https://www.justbikes.com.au/events/bridport-car-bike-show/1105933",
+      "sourceName": "Just Bikes"
+    },
+    {
       "id": "1edafd981074",
       "title": "10th Annual Northern Car/Bike Show & Shine",
       "description": "10th Annual Northern Car/Bike Show & Shine Jan 17th VIC, 3044",
@@ -164,6 +109,72 @@
       "state": "VIC",
       "category": "show",
       "sourceUrl": "https://www.justbikes.com.au/events/10th-annual-northern-car-bike-show-shine/1103846",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "fa841c9289ac",
+      "title": "The Hahndorf and Districts Lions Club Annual Swap Meet 2027",
+      "description": "The Hahndorf and Districts Lions Club Annual Swap Meet 2027 Jan 17th SA, 5245",
+      "startDate": "2027-01-27",
+      "location": "SA 5245",
+      "state": "SA",
+      "category": "swap_meet",
+      "sourceUrl": "https://www.justbikes.com.au/events/the-hahndorf-and-districts-lions-club-annual-swap-meet-2027/1105028",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "baedc7ea1c2a",
+      "title": "Morwell Swap Meet",
+      "description": "Morwell Swap Meet Feb 21st VIC, 3840",
+      "startDate": "2027-02-21",
+      "location": "VIC 3840",
+      "state": "VIC",
+      "category": "swap_meet",
+      "sourceUrl": "https://www.justbikes.com.au/events/morwell-swap-meet/1105942",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "0ce743985e9e",
+      "title": "North Coast Show and Shine",
+      "description": "North Coast Show and Shine Feb 21st NSW, 2478",
+      "startDate": "2027-02-21",
+      "location": "NSW 2478",
+      "state": "NSW",
+      "category": "show",
+      "sourceUrl": "https://www.justbikes.com.au/events/north-coast-show-and-shine/1096566",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "15371997bcfe",
+      "title": "Swap Meet Murray Bridge 2027",
+      "description": "Swap Meet Murray Bridge 2027 Feb 21st SA, 5253",
+      "startDate": "2027-02-27",
+      "location": "SA 5253",
+      "state": "SA",
+      "category": "swap_meet",
+      "sourceUrl": "https://www.justbikes.com.au/events/swap-meet-murray-bridge-2027/1103835",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "e205307e7332",
+      "title": "Toodyay Swap Meet",
+      "description": "Toodyay Swap Meet Mar 14th WA, 6566",
+      "startDate": "2027-03-14",
+      "location": "WA 6566",
+      "state": "WA",
+      "category": "swap_meet",
+      "sourceUrl": "https://www.justbikes.com.au/events/toodyay-swap-meet/1106147",
+      "sourceName": "Just Bikes"
+    },
+    {
+      "id": "8d443d617830",
+      "title": "Rumble and Roar charity motorcycle ride for prostate cancer",
+      "description": "Rumble and Roar charity motorcycle ride for prostate cancer Mar 20th SA, 5554",
+      "startDate": "2027-03-20",
+      "location": "SA 5554",
+      "state": "SA",
+      "category": "rally",
+      "sourceUrl": "https://www.justbikes.com.au/events/rumble-and-roar-charity-motorcycle-ride-for-prostate-cancer/1099850",
       "sourceName": "Just Bikes"
     },
     {
